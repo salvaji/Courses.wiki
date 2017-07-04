@@ -1,11 +1,13 @@
-Welcome to the Courses wiki!
+# Welcome to the Courses wiki!
 
-Nanodegree:
-  Machine Learning Engineer Nanodegree - Udacity
-  Siraj Raval's Deep Learning Nanodegree - Udacity
+## Nanodegree:
+  1. Machine Learning Engineer Nanodegree - Udacity
+  1. Siraj Raval's Deep Learning Nanodegree - Udacity
 
-Free Courses:
-  Programming Foundations with Python - Udacity
-  Statistics and Probability - Khan Academy
-  Linear Algebra - Khan Academy
-  Multivariable Calculus - Khan Academy
+## Free Courses:
+
+1. Programming Foundations with Python - Udacity
+1. Linear Algebra - Khan Academy
+1. Multivariable Calculus - Khan Academy
+1. Statistics and Probability - Khan Academy
+
